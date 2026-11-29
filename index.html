@@ -3,35 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UNORA | Connect • Collaborate • Grow</title>
+<title>UNORA - Connect, Collaborate, Grow</title>
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;background:#f7f5ff;color:#252044}
-header{background:#211746;color:white;padding:22px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-size:30px;font-weight:bold;letter-spacing:4px;color:#e9c878}
-nav{display:flex;gap:18px;flex-wrap:wrap}
+body{margin:0;font-family:Arial,sans-serif;background:#f7f5fc;color:#292044}
+header{background:#241744;color:white;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.logo{font-size:30px;font-weight:bold;letter-spacing:4px;color:#edcf83}
+nav{display:flex;gap:15px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-size:14px}
-nav a:hover{color:#e9c878}
-.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#211746,#7956ad);color:white}
-.hero h1{font-size:52px;margin:0 0 12px;letter-spacing:5px}
-.hero h2{color:#f1d68f}
-.hero p{font-size:17px;line-height:1.8}
-.btn{display:inline-block;background:#e9c878;color:#211746;padding:13px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:55px 8%}
-.section-title{text-align:center;color:#39276b;font-size:30px;margin-bottom:12px}
-.subtitle{text-align:center;color:#6b6478;margin-bottom:35px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:white;padding:25px;border-radius:15px;box-shadow:0 5px 20px #21174616;border:1px solid #eee9fa}
-.card h3{color:#50377e;font-size:21px}
-.card p{color:#625d70;line-height:1.6}
-.card button{background:#50377e;color:white;border:0;padding:11px 18px;border-radius:7px;cursor:pointer}
-.card button:hover{background:#7956ad}
-.about{background:#eee9fa;text-align:center}
-.about p{max-width:750px;margin:auto;line-height:1.8;color:#514b60}
-footer{background:#211746;color:white;text-align:center;padding:30px}
-footer strong{color:#e9c878;font-size:25px;letter-spacing:3px}
-@media(max-width:600px){header{justify-content:center;gap:15px}.hero h1{font-size:38px}nav{justify-content:center}}
+nav a:hover{color:#edcf83}
+.hero{text-align:center;padding:65px 20px;background:linear-gradient(135deg,#241744,#7957a8);color:white}
+.hero h1{font-size:48px;letter-spacing:5px;margin:0}
+.hero h2{color:#edcf83}
+.hero p{line-height:1.8}
+button{border:0;border-radius:7px;padding:11px 17px;background:#60418d;color:white;cursor:pointer;font-weight:bold}
+button:hover{background:#805eb0}
+.gold{background:#edcf83;color:#241744}
+section{padding:40px 7%}
+h2{text-align:center;color:#49316f}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;padding:22px;border-radius:13px;box-shadow:0 4px 15px #24174412}
+.card h3{color:#60418d}
+.card p{color:#686174;line-height:1.6}
+.panel{max-width:650px;margin:auto;background:white;padding:25px;border-radius:13px;box-shadow:0 4px 15px #24174412}
+input,select{width:100%;padding:12px;margin:8px 0 15px;border:1px solid #d8d0e8;border-radius:7px;font-size:15px}
+.result{background:#f0ebf8;padding:14px;border-radius:8px;margin:10px 0}
+.small{color:#766d83;font-size:13px}
+.about{background:#eee9fa;text-align:center;line-height:1.8}
+footer{text-align:center;background:#241744;color:white;padding:28px}
+footer strong{color:#edcf83;font-size:25px;letter-spacing:3px}
 </style>
 </head>
 <body>
@@ -40,9 +41,9 @@ footer strong{color:#e9c878;font-size:25px;letter-spacing:3px}
 <div class="logo">UNORA</div>
 <nav>
 <a href="#home">Home</a>
+<a href="#register">Join</a>
 <a href="#alumni">Alumni</a>
 <a href="#mentors">Mentors</a>
-<a href="#map">Global Map</a>
 <a href="#opportunities">Opportunities</a>
 <a href="#teams">Team Finder</a>
 </nav>
@@ -51,60 +52,164 @@ footer strong{color:#e9c878;font-size:25px;letter-spacing:3px}
 <div class="hero" id="home">
 <h1>UNORA</h1>
 <h2>Connect • Collaborate • Grow</h2>
-<p>Bringing MSGI students, alumni, mentors and professionals together.<br>
-Discover opportunities. Build connections. Shape your future.</p>
-<a class="btn" href="#features">Explore UNORA</a>
+<p>Where MSGI students, alumni and professionals connect.<br>
+Discover guidance, opportunities and meaningful collaborations.</p>
+<a href="#register"><button class="gold">Join Our Community</button></a>
 </div>
 
-<section id="features">
-<h2 class="section-title">Explore Our Community</h2>
-<p class="subtitle">One community. Countless possibilities.</p>
+<section id="register">
+<h2>Student Registration</h2>
+<div class="panel">
+<p>Introduce yourself to the UNORA community.</p>
+<label>Full Name</label>
+<input id="studentName" placeholder="Enter your name">
+<label>Department</label>
+<select id="department">
+<option value="">Select department</option>
+<option>Information Technology</option>
+<option>Computer Science</option>
+<option>Electronics and Communication</option>
+<option>Electrical and Electronics</option>
+<option>Mechanical Engineering</option>
+<option>Other</option>
+</select>
+<label>Year of Study</label>
+<select id="year">
+<option value="">Select year</option>
+<option>First Year</option>
+<option>Second Year</option>
+<option>Third Year</option>
+<option>Final Year</option>
+</select>
+<button onclick="registerStudent()">Register</button>
+<p id="registerMessage"></p>
+</div>
+</section>
+
+<section id="dashboard">
+<h2>Student Dashboard</h2>
 <div class="grid">
-
-<div class="card" id="alumni">
-<h3>Alumni Connect</h3>
-<p>Discover alumni journeys, professional experiences and career paths.</p>
-<button onclick="alert('Welcome to Alumni Connect! This is a demonstration.')">Explore Alumni</button>
+<div class="card"><h3>Alumni Network</h3><p>Explore alumni career journeys and experiences.</p><a href="#alumni"><button>Explore</button></a></div>
+<div class="card"><h3>Mentor Guidance</h3><p>Discover career guidance and mentorship.</p><a href="#mentors"><button>Find Mentor</button></a></div>
+<div class="card"><h3>Opportunities</h3><p>Explore learning and career opportunities.</p><a href="#opportunities"><button>Explore</button></a></div>
+<div class="card"><h3>Find a Team</h3><p>Connect with students for projects and ideas.</p><a href="#teams"><button>Find Team</button></a></div>
 </div>
+</section>
 
-<div class="card" id="mentors">
-<h3>Smart Mentor Match</h3>
-<p>Explore career interests and discover guidance from experienced mentors.</p>
-<button onclick="alert('Welcome to Smart Mentor Match! This is a demonstration.')">Find a Mentor</button>
+<section id="alumni">
+<h2>Alumni Connect</h2>
+<div class="panel">
+<p>Search the sample alumni directory.</p>
+<input id="alumniSearch" placeholder="Search by name, department or profession" oninput="searchAlumni()">
+<div id="alumniResults"></div>
+<p class="small">These are demonstration profiles, not verified MSGI alumni.</p>
 </div>
+</section>
 
-<div class="card" id="map">
-<h3>Global Alumni Map</h3>
-<p>Explore the global presence of the MSGI alumni community.</p>
-<button onclick="alert('Global Alumni Map demonstration. Real alumni locations will be added later.')">Explore Map</button>
+<section id="mentors">
+<h2>Smart Mentor Match</h2>
+<div class="panel">
+<p>Choose a career you want to explore.</p>
+<select id="career">
+<option value="">Select your career interest</option>
+<option>Software Engineer</option>
+<option>Web Developer</option>
+<option>Data Analyst</option>
+<option>AI / ML Engineer</option>
+<option>Cybersecurity Analyst</option>
+<option>Cloud Engineer</option>
+<option>Entrepreneur</option>
+</select>
+<button onclick="findMentor()">Find My Mentor</button>
+<div id="mentorResults"></div>
+<p class="small">Demo matching only. Mentor identities and availability must be verified before real use.</p>
 </div>
+</section>
 
-<div class="card" id="opportunities">
-<h3>Opportunity Hub</h3>
-<p>Discover internships, jobs, workshops, hackathons and learning opportunities.</p>
-<button onclick="alert('Welcome to Opportunity Hub! This is a demonstration.')">View Opportunities</button>
+<section id="opportunities">
+<h2>Opportunity Hub</h2>
+<div class="grid">
+<div class="card"><h3>Internships</h3><p>Explore internship and practical learning opportunities.</p><button onclick="showMessage('Internship listings will be added here.')">Explore</button></div>
+<div class="card"><h3>Hackathons</h3><p>Discover innovation challenges and coding events.</p><button onclick="showMessage('Hackathon listings will be added here.')">Explore</button></div>
+<div class="card"><h3>Workshops</h3><p>Find workshops to improve your technical skills.</p><button onclick="showMessage('Workshop listings will be added here.')">Explore</button></div>
+<div class="card"><h3>Jobs</h3><p>Discover career opportunities and job openings.</p><button onclick="showMessage('Job listings will be added here.')">Explore</button></div>
 </div>
+</section>
 
-<div class="card" id="teams">
-<h3>Team Finder</h3>
-<p>Find students with similar interests and collaborate on innovative projects.</p>
-<button onclick="alert('Welcome to Team Finder! This is a demonstration.')">Find Your Team</button>
+<section id="teams">
+<h2>Team Finder</h2>
+<div class="panel">
+<p>Tell us what kind of project team you want to join.</p>
+<input id="teamInterest" placeholder="Example: Web Development, AI, Robotics">
+<button onclick="findTeam()">Find a Team</button>
+<div id="teamResults"></div>
 </div>
+</section>
 
+<section id="map">
+<h2>Global Alumni Map</h2>
+<div class="panel">
+<p>Discover where our alumni community can grow around the world.</p>
+<div class="result">
+<h3>Global Community</h3>
+<p>Alumni locations and verified profiles will appear here once alumni voluntarily register.</p>
+</div>
 </div>
 </section>
 
 <section class="about">
-<h2 class="section-title">Our Vision</h2>
-<p>UNORA is a student-alumni networking initiative for Meenakshi Sundararajan Group of Institutions (MSGI). Our vision is to create a connected community where students can learn from alumni, receive career guidance, discover opportunities and collaborate towards a shared future.</p>
+<h2>Our Vision</h2>
+<p>UNORA is a student-alumni networking initiative for Meenakshi Sundararajan Group of Institutions (MSGI). We aim to connect students with alumni, mentors and professionals, helping them discover career guidance, opportunities and collaborations.</p>
+<h3>Together for a Greater Tomorrow</h3>
 </section>
 
 <footer>
 <strong>UNORA</strong>
 <p>Connect • Collaborate • Grow</p>
-<p>Together for a Greater Tomorrow</p>
 <p>MSGI Student & Alumni Community</p>
 </footer>
 
+<script>
+const alumni=[
+{name:"Demo Profile 1",department:"Information Technology",profession:"Software Engineer",career:"Software Engineer"},
+{name:"Demo Profile 2",department:"Computer Science",profession:"Web Developer",career:"Web Developer"},
+{name:"Demo Profile 3",department:"Information Technology",profession:"Data Analyst",career:"Data Analyst"},
+{name:"Demo Profile 4",department:"Electronics and Communication",profession:"AI / ML Engineer",career:"AI / ML Engineer"},
+{name:"Demo Profile 5",department:"Information Technology",profession:"Cybersecurity Analyst",career:"Cybersecurity Analyst"},
+{name:"Demo Profile 6",department:"Computer Science",profession:"Cloud Engineer",career:"Cloud Engineer"},
+{name:"Demo Profile 7",department:"Information Technology",profession:"Entrepreneur",career:"Entrepreneur"}
+];
+
+function registerStudent(){
+let name=document.getElementById("studentName").value.trim();
+let dept=document.getElementById("department").value;
+let year=document.getElementById("year").value;
+if(!name||!dept||!year){
+document.getElementById("registerMessage").innerText="Please complete all fields.";
+return;
+}
+document.getElementById("registerMessage").innerText="Welcome to the UNORA demo, "+name+"! Your details are not sent to a server.";
+}
+
+function searchAlumni(){
+let q=document.getElementById("alumniSearch").value.toLowerCase();
+let matches=alumni.filter(a=>(a.name+" "+a.department+" "+a.profession).toLowerCase().includes(q));
+document.getElementById("alumniResults").innerHTML=matches.length?matches.map(a=>`<div class="result"><b>${a.name}</b><br>${a.department}<br>${a.profession}</div>`).join(""):"No matching demo profiles found.";
+}
+searchAlumni();
+
+function findMentor(){
+let career=document.getElementById("career").value;
+let matches=alumni.filter(a=>a.career===career);
+document.getElementById("mentorResults").innerHTML=!career?"Please select a career interest.":matches.length?matches.map(a=>`<div class="result"><b>${a.name}</b><br>${a.profession}<br>Sample mentor profile</div>`).join(""):"No sample mentor available for this career yet.";
+}
+
+function findTeam(){
+let interest=document.getElementById("teamInterest").value.trim();
+document.getElementById("teamResults").innerHTML=interest?`<div class="result">Your interest: <b>${interest}</b><br>Team matching demonstration. Student profiles will appear when members join.</div>`:"Please enter your project interest.";
+}
+
+function showMessage(message){alert(message);}
+</script>
 </body>
 </html>
