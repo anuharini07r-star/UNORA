@@ -180,17 +180,36 @@ const alumni=[
 {name:"Demo Profile 7",department:"Information Technology",profession:"Entrepreneur",career:"Entrepreneur"}
 ];
 
-function registerStudent(){
-let name=document.getElementById("studentName").value.trim();
-let dept=document.getElementById("department").value;
-let year=document.getElementById("year").value;
-if(!name||!dept||!year){
-document.getElementById("registerMessage").innerText="Please complete all fields.";
-return;
-}
-document.getElementById("registerMessage").innerText="Welcome to the UNORA demo, "+name+"! Your details are not sent to a server.";
-}
+async function registerStudent() {
+  const full_name = prompt("Enter your full name:");
+  if (!full_name) return;
 
+  const department = prompt("Enter your department:");
+  if (!department) return;
+
+  const year = prompt("Enter your year:");
+  if (!year) return;
+
+  const career_goal = prompt("Enter your career goal:");
+  if (!career_goal) return;
+
+  const { data, error } = await supabaseClient
+    .from("students")
+    .insert([
+      {
+        full_name: full_name,
+        department: department,
+        year: year,
+        career_goal: career_goal
+      }
+    ]);
+
+  if (error) {
+    alert("Registration failed: " + error.message);
+  } else {
+    alert("Registration successful! Welcome to UNORA.");
+  }
+}
 function searchAlumni(){
 let q=document.getElementById("alumniSearch").value.toLowerCase();
 let matches=alumni.filter(a=>(a.name+" "+a.department+" "+a.profession).toLowerCase().includes(q));
