@@ -233,6 +233,24 @@ const supabaseClient = window.supabase.createClient(
 );
 
 console.log("UNORA Supabase connected!");
+async function registerStudent() {
+  const full_name = prompt("Enter your name");
+  const department = prompt("Enter your department");
+  const year = prompt("Enter your year");
+  const career_goal = prompt("Enter your career goal");
+
+  if (!full_name || !department || !year || !career_goal) return;
+
+  const { error } = await supabaseClient
+    .from("students")
+    .insert([{ full_name, department, year, career_goal }]);
+
+  if (error) {
+    alert(error.message);
+  } else {
+    alert("Registration successful!");
+  }
+}              
 </script>
 </body>
 </html>
