@@ -211,5 +211,18 @@ document.getElementById("teamResults").innerHTML=interest?`<div class="result">Y
 
 function showMessage(message){alert(message);}
 </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+const SUPABASE_URL = "https://pjvkolfsiakekkrepoom.supabase.co/rest/v1/";
+const SUPABASE_KEY = "sb_publishable_gycDNYQOdibmbxbpErllGA_Stz2OHCz";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
+
+console.log("UNORA Supabase connected!");
+</script>
 </body>
 </html>
