@@ -180,34 +180,25 @@ const alumni=[
 {name:"Demo Profile 7",department:"Information Technology",profession:"Entrepreneur",career:"Entrepreneur"}
 ];
 
-async function registerStudent() {
-  const full_name = prompt("Enter your full name:");
-  if (!full_name) return;
+ async function registerStudent() {
+  const full_name = prompt("Enter your name");
+  const department = prompt("Enter your department");
+  const year = prompt("Enter your year");
+  const career_goal = prompt("Enter your career goal");
 
-  const department = prompt("Enter your department:");
-  if (!department) return;
+  if (!full_name || !department || !year || !career_goal) {
+    alert("Please fill all details");
+    return;
+  }
 
-  const year = prompt("Enter your year:");
-  if (!year) return;
-
-  const career_goal = prompt("Enter your career goal:");
-  if (!career_goal) return;
-
-  const { data, error } = await supabaseClient
+  const { error } = await supabaseClient
     .from("students")
-    .insert([
-      {
-        full_name: full_name,
-        department: department,
-        year: year,
-        career_goal: career_goal
-      }
-    ]);
+    .insert([{ full_name, department, year, career_goal }]);
 
   if (error) {
-    alert("Registration failed: " + error.message);
+    alert(error.message);
   } else {
-    alert("Registration successful! Welcome to UNORA.");
+    alert("Registration successful!");
   }
 }
 function searchAlumni(){
